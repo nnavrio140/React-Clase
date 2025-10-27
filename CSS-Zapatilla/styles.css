@@ -1,0 +1,97 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* outline:  2px solid blue; */
+}
+
+body{
+    line-height:  1.4;
+    font-family: sans-serif;
+}
+
+.article{
+    position: relative;
+    border: 2px solid black;
+    width: 825px;
+    margin: 50px auto;
+}
+
+.article--titulo{
+    text-align: center;
+    font-size: 22px;
+    text-transform: uppercase;
+    color: rgb(58, 58, 58);
+    padding: 15px 0;
+    background-color: palegreen;
+    &::after{
+        content: "TOP";
+        display: inline-block;
+        background-color: yellow;
+        font-size: 16px;
+        font-weight: bold;
+        padding: 5px 10px;
+        color: black;
+        position: absolute;
+        top: -15px;
+        right: -15px;
+    }
+}
+
+.article--precio{
+    font-size: 24px;
+
+}
+
+.article--free{
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: rgb(75, 75, 75);
+    margin-bottom: 20px;
+}
+
+.article--masInfo{
+    display: inline-block;
+    margin-bottom: 15px;
+    &:link,
+    &:visited {
+        color: black;
+    }
+    &:hover,
+    &:active {
+        text-decoration: none;
+    }
+}
+
+.article--tituloproductodetalles{
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.article--lista{
+    list-style: square;
+    margin-left: 20px;
+}
+
+.btn{
+    width: 100%;
+    padding: 12px 24px;
+    color: white;
+    background-color: black;
+    border: none;
+    font-size: 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+    &:hover {
+        border-top: 4px solid black;
+        color: black;
+        background-color: white;
+    }
+}
+
+.btn--like{
+    position: absolute;
+    top: -15px;
+    left: -15px;
+}

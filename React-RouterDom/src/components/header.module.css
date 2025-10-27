@@ -1,0 +1,9 @@
+.header {
+    display: flex;
+    padding: 4px;
+    justify-content: space-between;
+}
+
+.color-fondo{
+    background-color: var(--secondary-background);
+}
